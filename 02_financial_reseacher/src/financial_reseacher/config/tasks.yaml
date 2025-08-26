@@ -1,0 +1,26 @@
+research_task:
+  description: >
+    Conduct a thorough research on company {company}. Focus on:
+    - Financial performance
+    - Market position
+    - Recent news and developments
+    - Competitor analysis
+
+    Make sure to organize your findings in a structured format with clear sections.
+  expected_output: >
+    A comprehensive report on company {company} covering all key aspects.
+  agent: researcher
+
+analysis_task:
+  description: >
+    Analyze the research findings on company {company} and extract key insights.
+    Your report should:
+    - Highlight the most important findings from the research
+    - Provide a clear and concise summary of each key insight
+    - Include relevant data and examples to support your analysis
+  expected_output: >
+    A polished and professional report on company {company} that presents key insights in a clear and concise manner.
+  agent: analyst
+  context:
+    - research_task
+  output_file: output/report.md
